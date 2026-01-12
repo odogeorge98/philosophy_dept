@@ -1,0 +1,411 @@
+/* Modern Contact Page Styles */
+.philo-contact-container {
+  background-color: #f9fafb;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3e50;
+  line-height: 1.6;
+  background-image: linear-gradient(rgba(249, 250, 251, 0.9), rgba(249, 250, 251, 0.9)), 
+                    url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=2400');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.philo-contact-header {
+  background-image: linear-gradient(rgba(179, 27, 27, 0.85), rgba(128, 19, 19, 0.9)), 
+                    url('https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=2400');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 80px 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.philo-header-overlay {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.philo-contact-header h1 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 2.8rem;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.philo-contact-header p {
+  margin: 15px 0 0;
+  font-size: 1.3rem;
+  opacity: 0.9;
+  font-weight: 300;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.philo-contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+@media (max-width: 992px) {
+  .philo-contact-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.philo-contact-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  border: 1px solid rgba(211, 47, 47, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.philo-contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.philo-card-header {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.philo-card-header h2 {
+  color: #2c3e50;
+  font-size: 1.6rem;
+  margin-top: 0;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid rgba(211, 47, 47, 0.2);
+  display: inline-block;
+}
+
+.philo-card-decoration {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 4px;
+  background: linear-gradient(to right, #d32f2f, #b71c1c);
+  border-radius: 2px;
+}
+
+.philo-contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.philo-contact-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.philo-contact-icon {
+  min-width: 50px;
+  height: 50px;
+  background: #f5f7fa;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d32f2f;
+  font-size: 1.2rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.philo-contact-item h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.2rem;
+  color: #2c3e50;
+}
+
+.philo-contact-item p {
+  margin: 0;
+  color: #546e7a;
+  line-height: 1.6;
+}
+
+.philo-social-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.philo-social-link {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f5f7fa;
+  color: #d32f2f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: all 0.2s;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.philo-social-link:hover {
+  background: #d32f2f;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* Staff List */
+.philo-staff-card {
+  background: linear-gradient(to bottom, rgba(255,255,255,0.95), rgba(249, 249, 249, 0.95));
+}
+
+.philo-staff-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.philo-staff-member {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.philo-staff-member:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.philo-staff-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  border: 3px solid #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-image: linear-gradient(135deg, #d32f2f 0%, #b71c1c 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.philo-staff-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+  color: #2c3e50;
+}
+
+.philo-staff-info p {
+  margin: 3px 0 10px;
+  color: #546e7a;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.philo-contact-method {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 5px;
+  color: #546e7a;
+  font-size: 0.9rem;
+}
+
+/* Contact Form */
+.philo-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.philo-form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.philo-form-group label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2c3e50;
+}
+
+.philo-form-group input,
+.philo-form-group textarea {
+  padding: 14px 18px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s;
+  background: #f9fafb;
+}
+
+.philo-form-group input:focus,
+.philo-form-group textarea:focus {
+  border-color: #d32f2f;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.1);
+  background: white;
+}
+
+.philo-form-group textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.philo-submit-button {
+  background: linear-gradient(to right, #d32f2f, #b71c1c);
+  color: white;
+  border: none;
+  padding: 16px 20px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(211, 47, 47, 0.3);
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.philo-submit-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(211, 47, 47, 0.4);
+}
+
+/* Map Styles */
+.philo-map-container {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.philo-map-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(255,255,255,0.1), rgba(255,255,255,0.1));
+  pointer-events: none;
+  z-index: 1;
+}
+
+.philo-map-notes {
+  background: #f5f7fa;
+  padding: 15px 20px;
+  border-radius: 0 0 10px 10px;
+  font-size: 0.95rem;
+  border-top: 2px solid #e0e0e0;
+}
+
+.philo-map-notes p {
+  margin: 8px 0;
+}
+
+/* Footer */
+.philo-contact-footer {
+  text-align: center;
+  padding: 25px;
+  color: #78909c;
+  font-size: 0.95rem;
+  border-top: 1px solid rgba(211, 47, 47, 0.1);
+  margin-top: 20px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+}
+
+/* Icon styles (using pseudo-elements) */
+.philo-icon-location::before { content: "📍"; }
+.philo-icon-phone::before { content: "📞"; }
+.philo-icon-email::before { content: "✉️"; }
+.philo-icon-hours::before { content: "🕒"; }
+.philo-icon-social::before { content: "🔗"; }
+.philo-icon-send::before { content: "✉️"; }
+.philo-icon-twitter::before { content: "🐦"; }
+.philo-icon-facebook::before { content: "📘"; }
+.philo-icon-linkedin::before { content: "💼"; }
+.philo-icon-instagram::before { content: "📸"; }
+
+
+
+
+
+
+/* ContactPage.module.css */
+
+/* 1) Base rule for any icon-wrapper */
+.philo-contact-icon {
+  display: flex;
+  align-items: center;      /* vertically center icon with its text */
+  justify-content: center;  /* center horizontally if needed */
+  margin-right: 0.75rem;    /* space between icon and text */
+}
+
+/* 2) Make sure the <img> inside .philo-contact-icon is sized */
+.philo-contact-icon img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* 3) Style for the social links list */
+.philo-social-links {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+/* 4) Each social-link wrapper */
+.philo-social-link img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+/* 5) Hover effect on social icons */
+.philo-social-link img:hover {
+  transform: scale(1.1);
+}
+
+/* 6) If you need custom spacing in each contact-item */
+.philo-contact-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+/* 7) Align the contact-method icons similarly */
+.philo-contact-method img {
+  width: 20px;
+  height: 20px;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}

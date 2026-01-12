@@ -1,0 +1,415 @@
+/*
+  Base Styles & Page Layout
+  ---------------------------------
+*/
+.philo-events-container {
+  background-color: #f9fafb;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3e50;
+  line-height: 1.6;
+  background-image: linear-gradient(rgba(249, 250, 251, 0.95), rgba(249, 250, 251, 0.95)), 
+                      url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=2400');
+  background-size: cover;
+  background-position: center;
+}
+
+.philo-events-content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Header Section */
+.philo-events-header {
+  background-image: linear-gradient(rgba(179, 27, 27, 0.85), rgba(128, 19, 19, 0.9)), 
+                      url('https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=2400');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 80px 30px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.philo-header-overlay {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.philo-events-header h1 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 2.8rem;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.philo-events-header p {
+  margin: 15px 0 0;
+  font-size: 1.3rem;
+  opacity: 0.9;
+  font-weight: 300;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Tab Navigation */
+.philo-events-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.philo-tab {
+  background: #f0f2f5;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  color: #546e7a;
+}
+
+.philo-tab:hover {
+  background: #e0e3e7;
+}
+
+.philo-tab.philo-active {
+  background: linear-gradient(to right, #d32f2f, #b71c1c);
+  color: white;
+  box-shadow: 0 4px 12px rgba(211, 47, 47, 0.3);
+}
+
+/* Main Content Layout */
+.philo-events-main {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 30px;
+}
+
+.philo-section-title {
+  color: #2c3e50;
+  font-size: 1.8rem;
+  margin-top: 0;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid rgba(211, 47, 47, 0.2);
+}
+
+.philo-events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 25px;
+}
+
+/* Event Cards */
+.philo-event-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(234, 234, 234, 0.8);
+  display: flex;
+  flex-direction: column;
+}
+
+.philo-event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.philo-event-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.philo-event-header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #2c3e50;
+  flex: 1;
+}
+
+.philo-event-status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Specific status colors */
+.philo-status-upcoming {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.philo-status-registration-open {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.philo-status-open {
+  background: #fff8e1;
+  color: #f57f17;
+}
+
+.philo-status-limited-spots {
+  background: #ffecb3;
+  color: #ff8f00;
+}
+
+.philo-event-details {
+  margin-bottom: 15px;
+}
+
+.philo-event-date,
+.philo-event-location,
+.philo-event-category {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #546e7a;
+  font-size: 0.95rem;
+}
+
+.philo-event-description {
+  color: #546e7a;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  flex: 1;
+  margin-bottom: 20px;
+}
+
+.philo-event-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+  flex-wrap: wrap;
+}
+
+/* New WhatsApp Contact Button for Events */
+.philo-contact-button {
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(to right, #25D366, #128C7E); /* WhatsApp green gradient */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.9rem;
+  text-decoration: none; /* Remove underline from <a> tag */
+  text-align: center;
+  white-space: nowrap;
+  flex-grow: 1; /* Allow button to grow and fill space */
+}
+
+.philo-contact-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(18, 140, 126, 0.4);
+}
+
+
+/* Sidebar */
+.philo-events-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.philo-sidebar-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(234, 234, 234, 0.8);
+}
+
+.philo-sidebar-card h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  font-size: 1.3rem;
+  padding-bottom: 15px;
+  border-bottom: 2px solid rgba(211, 47, 47, 0.1);
+}
+
+.philo-sidebar-card p {
+  margin-top: 0;
+  color: #546e7a;
+}
+
+.philo-submit-event {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #d32f2f, #b71c1c);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 15px;
+}
+
+.philo-submit-event:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(211, 47, 47, 0.3);
+}
+
+/* Deadlines list */
+.philo-deadlines-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.philo-deadlines-list li {
+  padding: 15px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.philo-deadlines-list li:last-child {
+  border-bottom: none;
+}
+
+.philo-deadline-date {
+  font-weight: 600;
+  color: #d32f2f;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.philo-deadline-title {
+  font-size: 0.95rem;
+  color: #2c3e50;
+}
+
+/* New Featured Events List (replaces calendar) */
+.philo-featured-events-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.philo-featured-events-list li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.philo-featured-events-list li:last-child {
+  border-bottom: none;
+}
+
+.philo-featured-event-date {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #d32f2f;
+  font-weight: 600;
+}
+
+.philo-date-day {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.philo-date-month {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.philo-featured-event-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.philo-featured-event-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  line-height: 1.3;
+}
+
+.philo-featured-event-category {
+  font-size: 0.85rem;
+  color: #546e7a;
+  margin-top: 5px;
+}
+
+/* Icon Placeholders */
+.philo-icon-calendar::before { content: "📅"; margin-right: 5px; }
+.philo-icon-location::before { content: "📍"; margin-right: 5px; }
+.philo-icon-category::before { content: "🏷️"; margin-right: 5px; }
+/* Removed .philo-icon-time as it's no longer used in the main event cards */
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .philo-events-main {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .philo-events-header {
+    padding: 50px 20px;
+  }
+
+  .philo-events-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .philo-events-header p {
+    font-size: 1.1rem;
+  }
+  
+  .philo-events-tabs {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .philo-events-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .philo-tab {
+    padding: 10px 15px;
+    font-size: 0.9rem;
+  }
+
+  .philo-event-header h3 {
+    font-size: 1.1rem;
+  }
+
+  .philo-event-actions {
+    flex-direction: column;
+  }
+}

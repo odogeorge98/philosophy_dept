@@ -1,0 +1,668 @@
+/* src/styles/StaffProfile.css */
+.staff-profile {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3e50;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* Header Styles */
+.profile-header {
+  background: linear-gradient(rgba(178, 18, 55, 0.9), rgba(178, 18, 55, 0.9));
+  padding: 2rem 0 3rem;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.university-banner {
+  display: flex;
+  align-items: center;
+  padding: 1rem 0;
+  margin-bottom: 1rem;
+}
+
+.university-logo {
+  width: 50px;
+  height: 50px;
+  background: transparent;
+  color: #b21237;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-right: 1rem;
+}
+
+.university-banner h1 {
+  color: white;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.profile-overview {
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.profile-image-container {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.profile-image {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.profile-badge {
+  position: absolute;
+  bottom: 15px;
+  right: 0;
+  background: #be9e51;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.profile-info {
+  flex: 1;
+  color: white;
+}
+
+.profile-info h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.profile-info h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.8rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.profile-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.profile-stats {
+  display: flex;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #be9e51;
+}
+
+.stat-label {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 1.1rem;
+}
+
+.contact-item svg {
+  width: 24px;
+  height: 24px;
+  color: #be9e51;
+}
+
+.contact-btn {
+  padding: 0.8rem 2rem;
+  background: transparent;
+  color: white;
+  border: 2px solid #be9e51;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: #be9e51;
+}
+
+.profile-tagline {
+  max-width: 800px;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  margin-top: 1rem;
+}
+
+.profile-tagline p {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.95);
+  font-style: italic;
+  text-align: center;
+}
+
+/* Main Content Styles */
+.profile-container {
+  max-width: 1200px;
+  margin: -50px auto 3rem;
+  padding: 0 2rem;
+  position: relative;
+  z-index: 2;
+}
+
+.profile-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+}
+
+.profile-column {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+  font-size: 1.8rem;
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+  position: relative;
+  padding: 1.5rem 2rem 0;
+  font-weight: 700;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 2rem;
+  height: 4px;
+  width: 60px;
+  background: linear-gradient(90deg, #b21237, #be9e51);
+  border-radius: 2px;
+}
+
+.section-content {
+  padding: 0 2rem 1.5rem;
+}
+
+/* About Section */
+.about-section p {
+  color: #5a5a5a;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.about-details {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.detail-item {
+  display: flex;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.detail-item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.detail-item span:first-child {
+  font-weight: 600;
+  color: #2c3e50;
+  min-width: 120px;
+}
+
+/* Research Interests */
+.research-section {
+  padding: 0 2rem 2rem;
+}
+
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.2rem;
+}
+
+.interest-card {
+  background: linear-gradient(135deg, rgba(178, 18, 55, 0.05) 0%, rgba(190, 158, 81, 0.05) 100%);
+  border: 1px solid rgba(178, 18, 55, 0.1);
+  border-radius: 12px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.interest-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, rgba(178, 18, 55, 0.1) 0%, rgba(190, 158, 81, 0.1) 100%);
+}
+
+.interest-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #b21237;
+}
+
+.interest-card h3 {
+  font-size: 1.1rem;
+  color: #2c3e50;
+}
+
+/* Supervised Students */
+.students-section {
+  padding: 0 2rem 2rem;
+}
+
+.students-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.student-card {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1.2rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.student-avatar {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #b21237 0%, #be9e51 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.student-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.3rem;
+}
+
+.student-info p {
+  color: #5a5a5a;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.status {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status.completed {
+  background: rgba(40, 167, 69, 0.15);
+  color: #28a745;
+}
+
+.status.candidate {
+  background: rgba(0, 123, 255, 0.15);
+  color: #007bff;
+}
+
+/* Publications */
+.publications-section {
+  padding: 0 2rem 2rem;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding: 0 0.5rem;
+}
+
+.view-all {
+  background: transparent;
+  color: #b21237;
+  border: 2px solid #b21237;
+  border-radius: 50px;
+  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.view-all:hover {
+  background: #b21237;
+  color: white;
+}
+
+.publications-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.8rem;
+}
+
+.publication-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.publication-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.pub-image {
+  width: 40%;
+  background-size: cover;
+  background-position: center;
+}
+
+.pub-content {
+  padding: 1.8rem;
+  width: 60%;
+}
+
+.pub-type {
+  display: inline-block;
+  background: rgba(190, 158, 81, 0.15);
+  color: #be9e51;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.pub-content h3 {
+  font-size: 1.4rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.pub-content p {
+  color: #5a5a5a;
+  margin-bottom: 1.5rem;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.pub-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #7e7e7e;
+  font-size: 0.9rem;
+  margin-bottom: 1.2rem;
+  font-style: italic;
+}
+
+.read-more {
+  display: inline-block;
+  color: #b21237;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  position: relative;
+  padding-bottom: 3px;
+}
+
+.read-more::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #be9e51;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease;
+}
+
+.read-more:hover {
+  color: #8e0e2a;
+}
+
+.read-more:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Additional Publications */
+.additional-publications {
+  padding: 0 2rem 2rem;
+}
+
+.pub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.pub-item {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.pub-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.pub-image {
+  height: 120px;
+  background-size: cover;
+  background-position: center;
+}
+
+.pub-details {
+  padding: 1.2rem;
+}
+
+.pub-type {
+  display: inline-block;
+  background: rgba(178, 18, 55, 0.1);
+  color: #b21237;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.pub-details h3 {
+  font-size: 1.1rem;
+  color: #2c3e50;
+  margin-bottom: 0.8rem;
+  line-height: 1.4;
+}
+
+.pub-details .read-more {
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .profile-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .profile-overview {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .profile-stats {
+    justify-content: center;
+  }
+  
+  .contact-info {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .publication-card {
+    flex-direction: column;
+  }
+  
+  .pub-image, .pub-content {
+    width: 100%;
+  }
+  
+  .pub-image {
+    height: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-stats {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .pub-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .profile-info h1 {
+    font-size: 2rem;
+  }
+  
+  .profile-image {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+@media (max-width: 576px) {
+  .header-content, .profile-container {
+    padding: 0 1.5rem;
+  }
+  
+  .university-banner {
+    padding: 1rem 0;
+  }
+  
+  .university-banner h1 {
+    font-size: 1.4rem;
+  }
+  
+  .profile-info h1 {
+    font-size: 1.8rem;
+  }
+  
+  .profile-info h2 {
+    font-size: 1.3rem;
+  }
+  
+  .section-title {
+    font-size: 1.6rem;
+    padding: 1rem 1.5rem 0;
+  }
+  
+  .interests-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .students-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* New CSS for the 'View All Publications' button */
+.publications-all-button-container {
+  display: flex;
+  justify-content: center; /* Centers the button horizontally */
+  margin-top: 2rem; /* Adds some space above the button */
+}
+
+.philo-view-all-button {
+  background-color: #b21237; /* Use a defined color variable if available, otherwise a direct hex code */
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.philo-view-all-button:hover {
+  background-color: #be9e51; /* Use a secondary color for hover effect */
+}

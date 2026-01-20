@@ -539,10 +539,10 @@ const Programs: React.FC = () => {
                     <span>{fac.email}</span>
                     <span>Office: {fac.office}</span>
                   </div>
-                  <div className={styles['faculty-actions']}>
+                 {/* <div className={styles['faculty-actions']}>
                     <button className={styles['faculty-button']}>View Profile</button>
                     <button className={`${styles['faculty-button']} ${styles.secondary}`}>Contact</button>
-                  </div>
+                  </div> */}
                 </div>
               </div>
             ))}
